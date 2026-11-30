@@ -99,7 +99,7 @@ With two or more people, local or online, the game plays as it always did.
 
 ## Downloads
 
-**[Download TriBA Alpha 1.0](https://github.com/AAL-TNRP-TRIBA/TriBA/releases/latest)** for Linux, Windows and Android. Every file has a checksum beside it. The release is also linked from [nimbusrecomp.org](https://nimbusrecomp.org/).
+**[Download TriBA Alpha 1.0](https://github.com/AAL-TNRP-TRIBA/TriBA/releases/latest)** for Linux, Windows and Android. Every file has a checksum beside it. The release is also linked from [nimbusrecomp.org](https://nimbusrecomp.org/). The optional HD asset packs for both cartridges are on the same release page: leave the ZIP zipped and link it with Find My Files.
 
 You need your own game files (USA versions). The app finds them with Find My Files. TriBA includes no game files, no ROMs and no BIOS files.
 
