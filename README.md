@@ -10,7 +10,7 @@ The first release, Alpha 1.0, carries the earlier working name ZelBA in its file
 
 ## The three TriBA games
 
-All three are on two cartridges: the first two share one.
+All three are on two cartridges: the first two share one. In the Alpha 1.0 app the two cartridges appear as the cards **Fourfold Sanctuary** (A Link to the Past and Four Swords, game ID AZLE01) and **Realm of the Tiny Cap** (The Minish Cap, game ID BZME01).
 
 * **The Legend of Zelda: Four Swords** (GBA, USA). **World first playable release.** This is the first native version of the GBA game that anyone can download and run, and the first on Linux and Android. It is also the first with native online crossplay in place of link cable emulation: 2 to 4 players across Linux, Windows and Android, or 2 to 4 players on one screen. One other community project, FourSwordsRecomp, has had local multiplayer running on Windows for people who build it themselves since November 2026; it has not put out a release or online play.
 * **The Legend of Zelda: A Link to the Past** (GBA, USA). **World first playable native port of the GBA version.** The SNES game already has a PC port (zelda3). The GBA version, with its voice clips, the Palace of the Four Sword and the Riddle Quest, had no playable native port until now.
