@@ -12,11 +12,11 @@ The first release, Alpha 1.0, carries the earlier working name ZelBA in its file
 
 All three are on two cartridges: the first two share one.
 
-* **The Legend of Zelda: Four Swords** (GBA, USA). **World first playable native port.** No other project has released a playable native version of the GBA game for PC, Linux or Android. It is also the first with native online crossplay in place of link cable emulation: 2 to 4 players across Linux, Windows and Android, or 2 to 4 players on one screen.
+* **The Legend of Zelda: Four Swords** (GBA, USA). **World first playable release.** This is the first native version of the GBA game that anyone can download and run, and the first on Linux and Android. It is also the first with native online crossplay in place of link cable emulation: 2 to 4 players across Linux, Windows and Android, or 2 to 4 players on one screen. One other community project, FourSwordsRecomp, has had local multiplayer running on Windows for people who build it themselves since November 2026; it has not put out a release or online play.
 * **The Legend of Zelda: A Link to the Past** (GBA, USA). **World first playable native port of the GBA version.** The SNES game already has a PC port (zelda3). The GBA version, with its voice clips, the Palace of the Four Sword and the Riddle Quest, had no playable native port until now.
 * **The Legend of Zelda: The Minish Cap** (GBA, USA). **Not a world first.** Native PC and Android versions already exist (zeldaret/tmc, MinishCapRecomp, Project Picori). Having all three games in one app with one library is a first. Single player.
 
-Two of the three are world firsts, and both are the first working static recompilations of their game.
+Two of the three are world firsts, and they are the first released static recompilations of the GBA cartridge.
 
 ## Online play: rollback, with the numbers
 
