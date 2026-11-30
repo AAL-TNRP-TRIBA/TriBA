@@ -1,0 +1,95 @@
+# TriBA
+
+**AAL > TNRP > TRIBA**
+
+TriBA is a free fan project by Animorph Allocations (AAL), from the makers of The Nimbus Recompilation Project (TNRP). It is a small native app for Linux, Windows and Android that holds three classic Game Boy Advance adventures. There is no emulator underneath. You bring your own game files.
+
+The first release, Alpha 1.0, carries the earlier working name ZelBA in its file names and on its screens. The project name is TriBA from here on.
+
+**Official website:** [nimbusrecomp.org](https://nimbusrecomp.org/)
+
+## The three TriBA games
+
+All three are on two cartridges: the first two share one.
+
+* **The Legend of Zelda: Four Swords** (GBA, USA). **World first playable native port.** No other project has released a playable native version of the GBA game for PC, Linux or Android. It is also the first with native online crossplay in place of link cable emulation: 2 to 4 players across Linux, Windows and Android, or 2 to 4 players on one screen.
+* **The Legend of Zelda: A Link to the Past** (GBA, USA). **World first playable native port of the GBA version.** The SNES game already has a PC port (zelda3). The GBA version, with its voice clips, the Palace of the Four Sword and the Riddle Quest, had no playable native port until now.
+* **The Legend of Zelda: The Minish Cap** (GBA, USA). **Not a world first.** Native PC and Android versions already exist (zeldaret/tmc, MinishCapRecomp, Project Picori). Having all three games in one app with one library is a first. Single player.
+
+Two of the three are world firsts, and both are the first working static recompilations of their game.
+
+## Online play: rollback, with the numbers
+
+Online play uses rollback. Your own buttons act at once, the other players' inputs are predicted, and when a prediction turns out wrong the game quietly rewinds and replays the few frames in question. A short loss of signal does not freeze the game.
+
+* Input delay: 1 frame.
+* Prediction window: up to 45 frames.
+* Every 60 frames all players compare the complete game state. A single difference would be reported as a desync.
+* Saving or restoring a full snapshot of two linked consoles takes about 0.16 milliseconds, and about 0.3 milliseconds for four.
+
+Measured with the Alpha 1.0 release files on 30 November 2026, two players going into a Four Swords stage and playing it:
+
+* Linux and Windows, online: 24,359 frames (6.8 minutes), 405 state comparisons, **0 desyncs**, 0 stalls.
+* Linux and Android, online: 57,682 frames (16.1 minutes), 961 state comparisons, **0 desyncs**, 0 stalls.
+
+Measured on earlier builds with the same game core:
+
+* Linux and Windows, home network: 27,310 frames (7.6 minutes), 455 state comparisons, **0 desyncs**, 0 stalls.
+* Linux and Windows, one session of 5.1 hours: 1,101,363 frames, 18,354 state comparisons, **0 desyncs**, 854 rollbacks.
+* A short four player stress test with 5 percent packet loss, 15 milliseconds of lag and 20 milliseconds of jitter added on purpose: 0 stalls, 0 desyncs.
+
+Speed: 59.7 frames per second, the speed of the original hardware, measured on an Android handheld with four players on one screen.
+
+## Four Swords for one player: work in progress
+
+Four Swords was made for 2 to 4 players. Alpha 1.0 lets one person play it with one controller, in the spirit of the later Anniversary Edition. This part is not finished. The honest state as of Alpha 1.0:
+
+* What works: you control one hero and a second hero is your partner. One button swaps heroes. The partner can wait, follow you, or move together with you for the jobs that need two heroes, such as pushing a heavy block or pulling a pair of levers.
+* The partner follows by itself in the Sea of Trees and in the first room of the Chambers of Insight. It stops at pits, water and other hazards and waits for you.
+* In Talus Cave, Death Mountain and Vaati's Palace the partner does not follow by itself yet. You move each hero in turn with the swap button.
+* It is two heroes, not four.
+* A whole stage cleared by one player from start to boss has not been proven yet. Expect rough edges.
+
+With two or more people, local or online, the game plays as it always did.
+
+## Downloads
+
+Releases will be listed on this repository under Releases, with a checksum for every file, and on [nimbusrecomp.org](https://nimbusrecomp.org/).
+
+You need your own game files (USA versions). The app finds them with Find My Files. TriBA includes no game files, no ROMs and no BIOS files.
+
+## The 16 TNRP games
+
+TriBA's bigger sibling, [The Nimbus Recompilation Project](https://github.com/thebabyhippo303/nimbus-recompilation-project), holds sixteen native ports from four consoles in one app, with online crossplay across Linux, Windows and Android. Dragon Ball is the heart of TNRP.
+
+GameCube
+
+* Dragon Ball Z: Budokai
+* Dragon Ball Z: Budokai 2
+* Dragon Ball Z: Sagas
+
+Game Boy Advance
+
+* Dragon Ball Z: Supersonic Warriors
+* Dragon Ball Z: Taiketsu
+
+PlayStation Portable
+
+* Dragon Ball Z: Tenkaichi Tag Team
+* Dragon Ball Z: Shin Budokai
+* Dragon Ball Z: Shin Budokai Another Road
+* Ridge Racer 2
+* Mobile Suit Gundam: Gundam vs. Gundam NEXT PLUS
+* Bleach: Heat the Soul 7
+
+PlayStation 2
+
+* Dragon Ball Z: Infinite World
+* Super Dragon Ball Z
+* Dragon Ball Z: Budokai Tenkaichi 3
+* Naruto Shippuden: Ultimate Ninja 5
+* Yu Yu Hakusho Forever
+
+Nineteen native ports across the two projects: 16 in TNRP and 3 in TriBA. Sixteen of the nineteen are world firsts: 14 in TNRP and 2 in TriBA.
+
+> **Legal notice:** TriBA ships only the native runtime. It includes no copyrighted game assets, ROMs or BIOS files. You need to supply your own legally dumped game files. TriBA is a fan project and is not affiliated with or endorsed by Nintendo.
