@@ -12,11 +12,54 @@ The first release, Alpha 1.0, carries the earlier working name ZelBA in its file
 
 All three are on two cartridges: the first two share one. In the Alpha 1.0 app the two cartridges appear as the cards **Fourfold Sanctuary** (A Link to the Past and Four Swords, game ID AZLE01) and **Realm of the Tiny Cap** (The Minish Cap, game ID BZME01).
 
-* **The Legend of Zelda: Four Swords** (GBA, USA). **World first playable release.** This is the first native version of the GBA game that anyone can download and run, and the first on Linux and Android. It is also the first with native online crossplay in place of link cable emulation: 2 to 4 players across Linux, Windows and Android, or 2 to 4 players on one screen. One other community project, FourSwordsRecomp, has had local multiplayer running on Windows for people who build it themselves since November 2026; it has not put out a release or online play.
-* **The Legend of Zelda: A Link to the Past** (GBA, USA). **World first playable native port of the GBA version.** The SNES game already has a PC port (zelda3). The GBA version, with its voice clips, the Palace of the Four Sword and the Riddle Quest, had no playable native port until now.
-* **The Legend of Zelda: The Minish Cap** (GBA, USA). **Not a world first.** Native PC and Android versions already exist (zeldaret/tmc, MinishCapRecomp, Project Picori). Having all three games in one app with one library is a first. Single player.
+Two of the three are world firsts, and they are the first released static recompilations of the GBA cartridge. TriBA uses none of the projects named below: its ports were lifted from the original cartridges by TNRP itself.
 
-Two of the three are world firsts, and they are the first released static recompilations of the GBA cartridge.
+### The Legend of Zelda: Four Swords (GBA, USA): world first playable release
+
+The first native version of the GBA game that anyone can download and run, the first on Linux and Android, and the first with native online crossplay in place of link cable emulation.
+
+Other active projects:
+
+* [FourSwordsRecomp](https://github.com/Jyhsus/FourSwordsRecomp): a static recompilation for PC. Since November 2026 it runs local multiplayer for 2 to 4 players on Windows for people who build it themselves. It has no release and no online play yet.
+* [lttp-recompiled](https://github.com/sp00nznet/lttp-recompiled): a static recompilation of the whole cartridge for Windows. By its own status table it does not reach the title screen yet.
+* [zeldaalttp](https://github.com/camthesaxman/zeldaalttp): a partial disassembly of the cartridge. It is not a port.
+
+What sets TriBA apart:
+
+* A finished download for Linux, Windows and Android. Nothing to build.
+* Online play for 2 to 4 players with rollback and crossplay between all three platforms, with Quick Match, friends and parties.
+* 2 to 4 players on one screen.
+* A mode for one player (work in progress, see below).
+* HD asset packs.
+
+### The Legend of Zelda: A Link to the Past (GBA, USA): world first playable native port of the GBA version
+
+The GBA version, with its voice clips, the Palace of the Four Sword and the Riddle Quest, had no playable native port until now.
+
+Other active projects:
+
+* The SNES game has a well known PC port, [zelda3](https://github.com/snesrev/zelda3), and newer SNES recompilations such as [ZeldaAlttPSNESRecomp](https://github.com/mstan/ZeldaAlttPSNESRecomp). Those are the SNES game, not the GBA version.
+* For the GBA version there are [lttp-recompiled](https://github.com/sp00nznet/lttp-recompiled) and the [zeldaalttp](https://github.com/camthesaxman/zeldaalttp) disassembly named above. Neither is playable.
+
+What sets TriBA apart:
+
+* It is the GBA version, complete, on Linux, Windows and Android.
+* It shares one card and one library with Four Swords, as on the original cartridge.
+* HD asset pack.
+
+### The Legend of Zelda: The Minish Cap (GBA, USA): not a world first
+
+Other active projects:
+
+* [zeldaret/tmc](https://github.com/zeldaret/tmc): the decompilation of the game.
+* [Project Picori](https://github.com/999sian/tmc): a native PC port made from that decompilation, for Linux, Windows and macOS, with community versions for Android and several handhelds.
+* [MinishCapRecomp](https://github.com/mstan/MinishCapRecomp): a static recompilation for PC, with a community Android version.
+
+What sets TriBA apart:
+
+* All three games in one app with one library: that is a first.
+* One build for Linux, Windows and Android.
+* HD asset pack. Single player.
 
 ## Online play: rollback, with the numbers
 
@@ -39,6 +82,8 @@ Measured on earlier builds with the same game core:
 * A short four player stress test with 5 percent packet loss, 15 milliseconds of lag and 20 milliseconds of jitter added on purpose: 0 stalls, 0 desyncs.
 
 Speed: 59.7 frames per second, the speed of the original hardware, measured on an Android handheld with four players on one screen.
+
+Picture: the largest picture size in Alpha 1.0 is 1080p. Up to 4K will follow quickly in an update.
 
 ## Four Swords for one player: work in progress
 
